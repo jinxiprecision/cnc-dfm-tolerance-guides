@@ -1,0 +1,9 @@
+finish_process,typical_thickness_um,growth_mode,per_wall_change_um,od_diameter_shift_um,id_bore_shift_um,max_recommended_alloy_note,masking_rule
+Type II Anodize (Clear / Dyed),5-18,Conversion (~50% in / 50% out),+2.5 to +9,+5 to +18,-5 to -18,General 6061/7075 aluminum,Mask H7 bearing bores if T > 10 um
+Type III Hardcoat Anodize (6061-T651),40-50,Conversion (~50% in / 50% out),+20 to +25,+40 to +50,-40 to -50,Ideal hardcoat alloy up to 50 um,Mandatory plug/mask <= M6 threads and H7 bores (or post-bore)
+Type III Hardcoat Anodize (7075-T651),25-40,Conversion (~50-60% in / 40-50% out),+10 to +20,+20 to +40,-20 to -40,High Cu limits reliable film to 25-40 um,Mandatory plug/mask <= M6 threads and H7 bores (or post-bore)
+Chromate Conversion (MIL-DTL-5541 / RoHS Clear),0.05-0.25,Chemical conversion,0,0,0,Negligible dimensional change; maintains RF conductivity,Mask only where selective insulator/topcoat contrasts apply
+Electroless Nickel (ENP High-P),8-25,Additive (100% outward buildup),+8 to +25,+16 to +50,-16 to -50,Uniform thickness even inside deep recesses/blind bores,Threads/bores shift 2x per-wall buildup; mask or pre-compensate
+Passivation (Citric / Nitric on 304/316L/17-4PH),0,Free-iron removal,0,0,0,Zero dimensional buildup; improves corrosion resistance,No masking required; verify clean blind holes pre-dip
+Black Oxide (Carbon / Alloy Steel),0.5-1.5,Chemical conversion,0,0,0,Negligible dimensional change; requires oil seal,Oil retention inside blind taps if cleanliness critical
+Zinc Electroplating + Trivalent Chromate,5-15,Additive (higher on external corners),+5 to +15,+10 to +30,-10 to -30,Edge dog-bone buildup on sharp exterior corners,Budget ISO 965-1 pre-plate thread allowance (6e/6f external undersize or 6G internal oversize) for >= 10 um

@@ -1,1 +1,5 @@
-init
+ra_um,ra_uin,rz_approx_um,surface_name,typical_process_route,relative_cycle_cost,verification_method,recommended_applications
+3.2,125,12.5-16.0,Standard As-Machined,Standard CNC milling/turning stepover (default if unspecified),1.0x,Visual comparator / stylus check,Brackets; enclosures; non-mating structural surfaces
+1.6,63,6.3-8.0,Fine CNC Machined,Reduced feed/rev and tighter stepover with fresh carbide insert,1.25x-1.4x,Profilometer Ra (Mitutoyo SJ-410) at 0.8 mm cutoff,Mating flanges; precision alignment pads; valve blocks
+0.8,32,3.2-4.0,Precision Finish / Turning,Wiper insert turning or high-speed ball/finish pass; minimal feed mark,1.6x-2.0x,Stylus profilometer (ISO 4287 / 21920),Dynamic O-ring grooves; hydraulic piston lands; RF sealing faces
+0.4,16,1.6-2.0,Ground / Super-Fine,Cylindrical or surface grinding / precision honing / lapping post-CNC,2.2x-3.5x+,Calibrated stylus profilometer + CMM,Rotating shaft seal journals; bearing races; optical reference surfaces

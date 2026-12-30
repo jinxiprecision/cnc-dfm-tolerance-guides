@@ -1,0 +1,33 @@
+class,dimension_type,range_min_mm,range_max_mm,tolerance_value,unit,notes
+f,linear,0.5,3,±0.05,mm,Fine class — use sparingly where general tolerance is tighter than medium
+f,linear,3,6,±0.05,mm,Fine class
+f,linear,6,30,±0.10,mm,Fine class
+f,linear,30,120,±0.15,mm,Fine class
+f,linear,120,400,±0.20,mm,Fine class
+f,linear,400,1000,±0.30,mm,Fine class
+m,linear,0.5,3,±0.10,mm,Medium class — standard CNC default for non-mating metallic features
+m,linear,3,6,±0.10,mm,Medium class
+m,linear,6,30,±0.20,mm,Medium class
+m,linear,30,120,±0.30,mm,Medium class
+m,linear,120,400,±0.50,mm,Medium class
+m,linear,400,1000,±0.80,mm,Medium class
+c,linear,0.5,3,±0.20,mm,Coarse class
+c,linear,3,6,±0.30,mm,Coarse class
+c,linear,6,30,±0.50,mm,Coarse class
+c,linear,30,120,±0.80,mm,Coarse class
+c,linear,120,400,±1.20,mm,Coarse class
+c,linear,400,1000,±2.00,mm,Coarse class
+v,linear,0.5,3,NA,mm,Very coarse — not specified below 3 mm
+v,linear,3,6,±0.50,mm,Very coarse class
+v,linear,6,30,±1.00,mm,Very coarse class
+v,linear,30,120,±1.50,mm,Very coarse class
+v,linear,120,400,±2.50,mm,Very coarse class
+v,linear,400,1000,±4.00,mm,Very coarse class
+f_m,chamfer_radius,0.5,3,±0.20,mm,Broken edges / external radii and chamfer heights
+f_m,chamfer_radius,3,6,±0.50,mm,Broken edges
+f_m,chamfer_radius,6,9999,±1.00,mm,Broken edges
+all,angular_shorter_leg,0,10,±1°00',deg_min,Based on length of shorter side forming the angle
+all,angular_shorter_leg,10,50,±0°30',deg_min,Shorter leg 10–50 mm
+all,angular_shorter_leg,50,120,±0°20',deg_min,Shorter leg 50–120 mm
+all,angular_shorter_leg,120,400,±0°10',deg_min,Shorter leg 120–400 mm
+all,angular_shorter_leg,400,9999,±0°05',deg_min,Shorter leg > 400 mm
